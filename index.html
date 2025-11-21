@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <svg aria-hidden="true" height="15" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true"
+                class="header-menu">
+                <path
+                    d="M1 2.75A.75.75 0 0 1 1.75 2h12.5a.75.75 0 0 1 0 1.5H1.75A.75.75 0 0 1 1 2.75Zm0 5A.75.75 0 0 1 1.75 7h12.5a.75.75 0 0 1 0 1.5H1.75A.75.75 0 0 1 1 7.75ZM1.75 12h12.5a.75.75 0 0 1 0 1.5H1.75a.75.75 0 0 1 0-1.5Z">
+                </path>
+            </svg>
+            <svg height="32" aria-hidden="true" viewBox="0 0 24 24" version="1.1" width="32" data-view-component="true"
+                class="github-logo">
+                <path
+                    d="M12 1C5.923 1 1 5.923 1 12c0 4.867 3.149 8.979 7.521 10.436.55.096.756-.233.756-.522 0-.262-.013-1.128-.013-2.049-2.764.509-3.479-.674-3.699-1.292-.124-.317-.66-1.293-1.127-1.554-.385-.207-.936-.715-.014-.729.866-.014 1.485.797 1.691 1.128.99 1.663 2.571 1.196 3.204.907.096-.715.385-1.196.701-1.471-2.448-.275-5.005-1.224-5.005-5.432 0-1.196.426-2.186 1.128-2.956-.111-.275-.496-1.402.11-2.915 0 0 .921-.288 3.024 1.128a10.193 10.193 0 0 1 2.75-.371c.936 0 1.871.123 2.75.371 2.104-1.43 3.025-1.128 3.025-1.128.605 1.513.221 2.64.111 2.915.701.77 1.127 1.747 1.127 2.956 0 4.222-2.571 5.157-5.019 5.432.399.344.743 1.004.743 2.035 0 1.471-.014 2.654-.014 3.025 0 .289.206.632.756.522C19.851 20.979 23 16.854 23 12c0-6.077-4.922-11-11-11Z">
+                </path>
+            </svg>
+            <h1 class="head">Dashboard</h1>
+            <form class="search-bar">
+                <input type="search" placeholder="Type / to search" class="srh-input">
+            </form>
+            
+            <div class="copildown">
+                <abbr title="Chat with Copilot">
+                <img src="https://raw.githubusercontent.com/gilbarbara/logos/de2c1f96ff6e74ea7ea979b43202e8d4b863c655/logos/github-copilot.svg"
+                    class="copilot">
+                    </abbr>
+                    <abbr title="Open Copilot…">
+                <img src="data:image/png;base64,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" class="down-arrow">
+                </abbr>
+            </div>
+            
+            <div class="plusdown">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="create-new">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                </svg>
+ <abbr title="Create new…">
+                <img src="data:image/png;base64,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" class="down-arrow2">
+                 </abbr>
+               
+            </div>
+            <abbr title="Your issues">
+            <a href="/issues"
+                data-analytics-event="{&quot;category&quot;:&quot;Global navigation&quot;,&quot;action&quot;:&quot;ISSUES_HEADER&quot;,&quot;label&quot;:null}"
+                id="icon-button-dca6e4d7-76ba-459a-9afe-4b351f96f5f4"
+                aria-labelledby="tooltip-12504494-86d4-4787-8d10-4667b111f722" data-view-component="true" class="issue">
+                <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16"
+                    data-view-component="true" class="octicon octicon-issue-opened Button-visual">
+                    <path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
+                    <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"
+                        class="issue"></path>
+                </svg>
+                
+            </a>
+            </abbr>
+            <abbr title="Your pull requests">
+            <a href="/pulls"
+                data-analytics-event="{&quot;category&quot;:&quot;Global navigation&quot;,&quot;action&quot;:&quot;PULL_REQUESTS_HEADER&quot;,&quot;label&quot;:null}"
+                id="icon-button-5ff6942a-f3fa-44f7-8dc4-1161a15ed940"
+                aria-labelledby="tooltip-fa2fe368-947a-4615-9897-ec71f74f6622" data-view-component="true"
+                class="pull-icon"> <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16"
+                    data-view-component="true" class="octicon octicon-git-pull-request Button-visual">
+                    <path
+                        d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z">
+                    </path>
+                </svg>
+            </a>
+            </abbr>
+            <abbr title="You have no unread notifications">
+            <a id="AppHeader-notifications-button" href="/notifications"
+                aria-labelledby="notification-indicator-tooltip" data-hotkey="g n"
+                data-target="notification-indicator.link"
+                data-analytics-event="{&quot;category&quot;:&quot;Global navigation&quot;,&quot;action&quot;:&quot;NOTIFICATIONS_HEADER&quot;,&quot;label&quot;:&quot;icon:read&quot;}"
+                data-view-component="true" class="notify"> <svg aria-hidden="true" height="16" viewBox="0 0 16 16"
+                    version="1.1" width="16" data-view-component="true" class="octicon octicon-inbox Button-visual">
+                    <path
+                        d="M2.8 2.06A1.75 1.75 0 0 1 4.41 1h7.18c.7 0 1.333.417 1.61 1.06l2.74 6.395c.04.093.06.194.06.295v4.5A1.75 1.75 0 0 1 14.25 15H1.75A1.75 1.75 0 0 1 0 13.25v-4.5c0-.101.02-.202.06-.295Zm1.61.44a.25.25 0 0 0-.23.152L1.887 8H4.75a.75.75 0 0 1 .6.3L6.625 10h2.75l1.275-1.7a.75.75 0 0 1 .6-.3h2.863L11.82 2.652a.25.25 0 0 0-.23-.152Zm10.09 7h-2.875l-1.275 1.7a.75.75 0 0 1-.6.3h-3.5a.75.75 0 0 1-.6-.3L4.375 9.5H1.5v3.75c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25Z">
+                    </path>
+                </svg>
+            </a>
+            </abbr>
+            <img src="https://media-mrs2-1.cdn.whatsapp.net/v/t61.24694-24/483708491_664018376135409_2549336862959929729_n.jpg?ccb=11-4&oh=01_Q5Aa3AGuOyswZ0L0ZXLXxVMnTeLzKhB_VVx9BOnQ_g0etkAK4Q&oe=692DCFFB&_nc_sid=5e03e0&_nc_cat=108" alt="" size="32" height="32" width="32"
+                data-view-component="true" class="profile-img">
+        </header>
+    </div>
+</body>
